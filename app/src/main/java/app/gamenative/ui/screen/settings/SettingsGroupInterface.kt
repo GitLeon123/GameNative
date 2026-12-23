@@ -148,6 +148,18 @@ fun SettingsGroupInterface(
 
     // Status bar hide/show confirmation dialog
     var showStatusBarRestartDialog by rememberSaveable { mutableStateOf(false) }
+
+    var gameHubConsoleMode by rememberSaveable { mutableStateOf(PrefManager.gameHubConsoleMode) }
+    SettingsSwitch(
+        colors = settingsTileColorsAlt(),
+        title = { Text(text = stringResource(R.string.settings_interface_gamehub_console_title)) },
+        subtitle = { Text(text = stringResource(R.string.settings_interface_gamehub_console_subtitle)) },
+        state = gameHubConsoleMode,
+        onCheckedChange = {
+            gameHubConsoleMode = it
+            PrefManager.gameHubConsoleMode = it
+        },
+    )
     var pendingStatusBarValue by rememberSaveable { mutableStateOf<Boolean?>(null) }
     var showStatusBarLoadingDialog by rememberSaveable { mutableStateOf(false) }
     var hideStatusBar by rememberSaveable { mutableStateOf(PrefManager.hideStatusBarWhenNotInGame) }

@@ -26,6 +26,16 @@
 
 </div>
 
+## GameHub Console interface (this fork)
+
+This fork adds an optional **GameHub Console interface**. Open **Settings → Interface → GameHub Console interface** to use a controller-first shelf with large game cards and quick navigation. Turn it off at any time to return to the normal library layout. The choice is stored on the device and does not change installed games or accounts.
+
+### Staying current with GameNative
+
+The `Sync GameNative upstream` workflow checks the official repository every six hours and can also be started from the Actions tab. It opens a pull request containing upstream changes so the console UI can be reviewed during merges.
+
+Android applications are compiled binaries, so an upstream source merge cannot update an already installed APK by itself. After merging a sync pull request, build and publish a fork release for users to install. Runtime library metadata continues to use the official GameNative services.
+
 ---
 
 GameNative lets you run the PC games in your Steam, Epic and GOG libraries directly on Android — no streaming required. Your saves sync to the cloud, so you can stop on your PC and keep going on your phone.

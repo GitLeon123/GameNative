@@ -157,6 +157,8 @@
     <string name="curated_list_4_3_name">Does it 4:3?</string>
     <string name="settings_interface_library_tabs_title">Library tabs</string>
     <string name="settings_interface_library_tabs_subtitle">Choose which tabs appear in the library.</string>
+    <string name="settings_interface_gamehub_console_title">GameHub Console interface</string>
+    <string name="settings_interface_gamehub_console_subtitle">Use a controller-first shelf with large game cards, quick navigation, and a console-style layout.</string>
     <string name="settings_interface_library_tabs_none">No store tabs</string>
     <string name="default_user_name">User</string>
 

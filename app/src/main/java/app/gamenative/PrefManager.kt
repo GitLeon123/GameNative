@@ -1376,6 +1376,12 @@ object PrefManager {
         }
     }
 
+    /** Uses the controller-first GameHub-style shelf as the default library surface. */
+    private val GAMEHUB_CONSOLE_MODE = booleanPreferencesKey("gamehub_console_mode")
+    var gameHubConsoleMode: Boolean
+        get() = getPref(GAMEHUB_CONSOLE_MODE, false)
+        set(value) = setPref(GAMEHUB_CONSOLE_MODE, value)
+
     private val PENDING_CHECKOUTS_ENC = byteArrayPreferencesKey("pending_checkouts_enc")
     val pendingCheckouts: String
         get() {

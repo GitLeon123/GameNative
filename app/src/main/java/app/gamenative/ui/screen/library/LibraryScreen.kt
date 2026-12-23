@@ -376,6 +376,7 @@ private fun LibraryScreenContent(
         mutableStateOf(if (themed) PrefManager.themedLibraryLayout else PaneType.UNDECIDED)
     }
     val currentPaneType = when {
+        PrefManager.gameHubConsoleMode -> PaneType.ROW
         !themed -> savedPaneType
         themedPaneType != PaneType.UNDECIDED -> themedPaneType
         else -> themeSpec.layout?.libraryLayout.toThemePaneType() ?: savedPaneType
