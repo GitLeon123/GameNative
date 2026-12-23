@@ -36,4 +36,5 @@ jobs:
           git push --set-upstream origin "$branch"
           gh pr create --base master --head "$branch" \
             --title "Sync upstream GameNative changes" \
-            --body "Automated sync from utkarshdalal/GameNative. Review the merge and run the fork build before merging."
+            --body "Automated sync from utkarshdalal/GameNative. Review the merge and run the fork build before merging." \
+            || echo "The branch was pushed. Open a pull request manually if this fork's token cannot create one."
